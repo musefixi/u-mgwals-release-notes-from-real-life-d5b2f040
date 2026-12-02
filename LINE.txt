@@ -1,0 +1,1 @@
+v3.0.1 — Removed "just one more episode" from bedtime settings; sleep remains in beta since 2019.
